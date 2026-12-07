@@ -1,0 +1,11 @@
+fastapi>=0.162,<1
+uvicorn[standard]>=0.34,<1
+psycopg2-binary>=2.9,<3
+langgraph>=0.6,<1
+langfuse>=3,<4
+guardrails-ai==0.11.0
+opentelemetry-api>=1.45,<2
+opentelemetry-sdk>=1.45,<2
+opentelemetry-exporter-otlp-proto-http>=1.45,<2
+ddgs>=9.16,<10
+lxml>=5,<7

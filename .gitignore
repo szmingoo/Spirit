@@ -1,0 +1,9 @@
+.env.docker
+.env
+.infra/
+var/
+projects/
+webapp/__pycache__/
+.tmp/
+.venv/
+webapp/certs/*.crt

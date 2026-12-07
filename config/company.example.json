@@ -1,0 +1,25 @@
+{
+  "company_name": "Spirit AI Company",
+  "owner_email": "254901517@qq.com",
+  "command_prefix": "[公司指令]",
+  "email": {
+    "account": "254901517@qq.com",
+    "imap_host": "imap.qq.com",
+    "imap_port": 993,
+    "smtp_host": "smtp.qq.com",
+    "smtp_port": 465,
+    "poll_seconds": 60
+  },
+  "paths": {
+    "workspace": "projects",
+    "state_db": "var/company.db",
+    "secret_file": "var/qq-auth.dpapi"
+  },
+  "codex": {
+    "executable": "codex",
+    "market_agent": ".cursor/agents/market-department.md",
+    "rd_agent": ".cursor/agents/rd-department.md",
+    "market_sandbox": "read-only",
+    "rd_sandbox": "workspace-write"
+  }
+}

@@ -1,0 +1,53 @@
+services:
+  spirit-backend:
+    build:
+      context: ./webapp
+    image: spirit-backend:latest
+    container_name: spirit-backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@spirit-postgres:5432/${POSTGRES_DB}
+      SPIRIT_HOST: 0.0.0.0
+      PORT: "4173"
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-http://host.docker.internal:1234/v1}
+      MODEL_NAME: ${MODEL_NAME:-minicpm-v-4.6}
+    ports:
+      - "4173:4173"
+    volumes:
+      - ./dist:/app/dist:ro
+    depends_on:
+      spirit-postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4173/api/health')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 20s
+      retries: 12
+
+  spirit-postgres:
+    build:
+      context: ./infra/postgres
+    image: spirit-postgres:17
+    container_name: spirit-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "${POSTGRES_HOST_PORT}:5432"
+    volumes:
+      - spirit_postgres17_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  spirit_postgres17_data:

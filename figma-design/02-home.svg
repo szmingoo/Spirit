@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="1440" height="860" fill="#f4f7f1"/>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <g id="topbar">
+    <text x="56" y="52" font-size="12" fill="#718078">Spirit<span fill="#aab4ad"> / </span>公告板</text>
+    <g transform="translate(1240,36)">
+      <rect width="144" height="32" rx="999" fill="#e6f3e9" stroke="#d5ead9"/>
+      <circle cx="18" cy="16" r="3.5" fill="#2e7556"/>
+      <text x="30" y="21" font-size="11" font-weight="750" fill="#2e7556">PostgreSQL 在线</text>
+    </g>
+  </g>
+
+  <!-- ==================== HERO ==================== -->
+  <g id="hero">
+    <text x="720" y="120" text-anchor="middle" font-size="11" font-weight="850" letter-spacing="2.5" fill="#2e7556">MARKET INTELLIGENCE · 25 NOV 2026</text>
+    <text x="720" y="186" text-anchor="middle" font-size="58" font-weight="850" letter-spacing="-2" fill="#14211b">把市场信号，变成下一步动作。</text>
+  </g>
+
+  <!-- ==================== METRICS ==================== -->
+  <g id="metrics">
+    <!-- metric 1 -->
+    <g transform="translate(56,230)">
+      <rect width="323" height="88" rx="15" fill="#ffffff" fill-opacity="0.7" stroke="#e4e9e2"/>
+      <text x="16" y="30" font-size="11" fill="#718078">市场公告</text>
+      <text x="16" y="64" font-size="24" font-weight="800" letter-spacing="-1" fill="#14211b">03</text>
+      <text x="16" y="80" font-size="10" fill="#718078">已完成调研</text>
+    </g>
+    <!-- metric 2 -->
+    <g transform="translate(391,230)">
+      <rect width="323" height="88" rx="15" fill="#ffffff" fill-opacity="0.7" stroke="#e4e9e2"/>
+      <text x="16" y="30" font-size="11" fill="#718078">今日新增</text>
+      <text x="16" y="64" font-size="24" font-weight="800" letter-spacing="-1" fill="#14211b">00</text>
+      <text x="16" y="80" font-size="10" fill="#718078">2C / 2B / 2G</text>
+    </g>
+    <!-- metric 3 -->
+    <g transform="translate(726,230)">
+      <rect width="323" height="88" rx="15" fill="#ffffff" fill-opacity="0.7" stroke="#e4e9e2"/>
+      <text x="16" y="30" font-size="11" fill="#718078">待老板确认</text>
+      <text x="16" y="64" font-size="24" font-weight="800" letter-spacing="-1" fill="#14211b">03</text>
+      <text x="16" y="80" font-size="10" fill="#718078">讨论区可追问</text>
+    </g>
+    <!-- metric 4 -->
+    <g transform="translate(1061,230)">
+      <rect width="323" height="88" rx="15" fill="#ffffff" fill-opacity="0.7" stroke="#e4e9e2"/>
+      <text x="16" y="30" font-size="11" fill="#718078">定时调研</text>
+      <text x="16" y="64" font-size="24" font-weight="800" letter-spacing="-1" fill="#14211b">08:00</text>
+      <text x="16" y="80" font-size="10" fill="#718078">每天自动开始</text>
+    </g>
+  </g>
+
+  <!-- ==================== SECTION HEAD ==================== -->
+  <g id="section-head">
+    <text x="56" y="372" font-size="17" font-weight="800" letter-spacing="-0.5" fill="#14211b">市场部公告</text>
+    <text x="56" y="390" font-size="11" fill="#718078">每天早上 8:00 自动调研。卡片是结果，讨论区有给老板的简短汇报。</text>
+
+    <!-- filters (right aligned, end at x=1384) -->
+    <g id="filters">
+      <g transform="translate(1212,356)"><rect width="62" height="30" rx="999" fill="#183b2d"/><text x="31" y="20" text-anchor="middle" font-size="10" font-weight="750" fill="#ffffff">全部</text></g>
+      <g transform="translate(1122,356)"><rect width="84" height="30" rx="999" fill="#ffffff" fill-opacity="0.66" stroke="#e4e9e2"/><text x="42" y="20" text-anchor="middle" font-size="10" font-weight="750" fill="#718078">2C 消费者</text></g>
+      <g transform="translate(1062,356)"><rect width="54" height="30" rx="999" fill="#ffffff" fill-opacity="0.66" stroke="#e4e9e2"/><text x="27" y="20" text-anchor="middle" font-size="10" font-weight="750" fill="#718078">2B 企业</text></g>
+      <g transform="translate(1002,356)"><rect width="54" height="30" rx="999" fill="#ffffff" fill-opacity="0.66" stroke="#e4e9e2"/><text x="27" y="20" text-anchor="middle" font-size="10" font-weight="750" fill="#718078">2G 政府</text></g>
+    </g>
+  </g>
+
+  <!-- ==================== CARDS ==================== -->
+  <g id="cards">
+    <!-- Card 1 : 制造业 -->
+    <g transform="translate(56,420)">
+      <rect width="432" height="284" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <rect width="432" height="4" rx="2" fill="#2e7556"/>
+      <!-- card-top -->
+      <g transform="translate(18,30)">
+        <rect width="64" height="22" rx="999" fill="#2e7556" fill-opacity="0.1"/>
+        <circle cx="11" cy="11" r="3" fill="#2e7556"/>
+        <text x="20" y="15" font-size="10" font-weight="850" fill="#2e7556">制造业</text>
+        <text x="398" y="15" text-anchor="end" font-size="10" fill="#9aa69e">2026-11-06</text>
+      </g>
+      <text x="18" y="78" font-size="19" font-weight="800" letter-spacing="-0.5" fill="#14211b">非标制造 AI 来图报价助手</text>
+      <text x="18" y="106" font-size="12" fill="#718078">把 PDF、图片、STEP 图纸变成可解释的报价初稿，</text>
+      <text x="18" y="124" font-size="12" fill="#718078">先帮机加工与钣金厂缩短报价时间。</text>
+      <!-- stats -->
+      <g transform="translate(18,158)">
+        <rect width="190" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="10" y="20" font-size="13" font-weight="800" fill="#14211b">14万+</text>
+        <text x="10" y="38" font-size="9" fill="#718078">专精特新企业池</text>
+        <rect x="198" width="198" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="208" y="20" font-size="13" font-weight="800" fill="#14211b">¥1.2–3.6万</text>
+        <text x="208" y="38" font-size="9" fill="#718078">年订阅情景</text>
+      </g>
+      <!-- footer -->
+      <line x1="18" y1="232" x2="414" y2="232" stroke="#e4e9e2"/>
+      <text x="18" y="256" font-size="10" font-weight="800" fill="#2e7556">首选 · 建议验证</text>
+      <text x="414" y="256" text-anchor="end" font-size="11" font-weight="850" fill="#14211b">查看详情 →</text>
+    </g>
+
+    <!-- Card 2 : 跨境电商 -->
+    <g transform="translate(503,420)">
+      <rect width="432" height="284" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <rect width="432" height="4" rx="2" fill="#4189a8"/>
+      <g transform="translate(18,30)">
+        <rect width="76" height="22" rx="999" fill="#4189a8" fill-opacity="0.1"/>
+        <circle cx="11" cy="11" r="3" fill="#4189a8"/>
+        <text x="20" y="15" font-size="10" font-weight="850" fill="#4189a8">跨境电商</text>
+        <text x="398" y="15" text-anchor="end" font-size="10" fill="#9aa69e">2026-11-06</text>
+      </g>
+      <text x="18" y="78" font-size="19" font-weight="800" letter-spacing="-0.5" fill="#14211b">跨境电商 SKU 合规检查助手</text>
+      <text x="18" y="106" font-size="12" fill="#718078">扫描商品页、包装与说明书，输出 GPSR、标签、</text>
+      <text x="18" y="124" font-size="12" fill="#718078">责任人和平台整改清单。</text>
+      <g transform="translate(18,158)">
+        <rect width="190" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="10" y="20" font-size="13" font-weight="800" fill="#14211b">12万+</text>
+        <text x="10" y="38" font-size="9" fill="#718078">跨境经营主体</text>
+        <rect x="198" width="198" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="208" y="20" font-size="13" font-weight="800" fill="#14211b">¥399–1999</text>
+        <text x="208" y="38" font-size="9" fill="#718078">月订阅情景</text>
+      </g>
+      <line x1="18" y1="232" x2="414" y2="232" stroke="#e4e9e2"/>
+      <text x="18" y="256" font-size="10" font-weight="800" fill="#4189a8">次选 · 刚需市场</text>
+      <text x="414" y="256" text-anchor="end" font-size="11" font-weight="850" fill="#14211b">查看详情 →</text>
+    </g>
+
+    <!-- Card 3 : 本地服务 -->
+    <g transform="translate(950,420)">
+      <rect width="432" height="284" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <rect width="432" height="4" rx="2" fill="#7264bd"/>
+      <g transform="translate(18,30)">
+        <rect width="76" height="22" rx="999" fill="#7264bd" fill-opacity="0.1"/>
+        <circle cx="11" cy="11" r="3" fill="#7264bd"/>
+        <text x="20" y="15" font-size="10" font-weight="850" fill="#7264bd">本地服务</text>
+        <text x="398" y="15" text-anchor="end" font-size="10" fill="#9aa69e">2026-11-06</text>
+      </g>
+      <text x="18" y="78" font-size="19" font-weight="800" letter-spacing="-0.5" fill="#14211b">本地小店 AI 获客与内容运营副驾驶</text>
+      <text x="18" y="106" font-size="12" fill="#718078">把门店素材、活动和评价变成短视频脚本、</text>
+      <text x="18" y="124" font-size="12" fill="#718078">团购套餐与线索周报。</text>
+      <g transform="translate(18,158)">
+        <rect width="190" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="10" y="20" font-size="13" font-weight="800" fill="#14211b">1389万</text>
+        <text x="10" y="38" font-size="9" fill="#718078">成长型个体户</text>
+        <rect x="198" width="198" height="48" rx="10" fill="#f1f5f0"/>
+        <text x="208" y="20" font-size="13" font-weight="800" fill="#14211b">¥199/月</text>
+        <text x="208" y="38" font-size="9" fill="#718078">起步定价情景</text>
+      </g>
+      <line x1="18" y1="232" x2="414" y2="232" stroke="#e4e9e2"/>
+      <text x="18" y="256" font-size="10" font-weight="800" fill="#7264bd">备选 · 需求大竞争强</text>
+      <text x="414" y="256" text-anchor="end" font-size="11" font-weight="850" fill="#14211b">查看详情 →</text>
+    </g>
+  </g>
+
+  <!-- frame label -->
+  <g id="frame-label" transform="translate(56,760)">
+    <text x="0" y="0" font-size="10" font-weight="800" letter-spacing="1.5" fill="#9aa69e">FRAME · HOME / 公告板</text>
+    <text x="0" y="16" font-size="10" fill="#718078">1440 × 860 · 对应 App.jsx → Home 视图</text>
+  </g>
+</svg>

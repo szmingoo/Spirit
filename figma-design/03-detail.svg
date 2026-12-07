@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1660" viewBox="0 0 1440 1660" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="1440" height="1660" fill="#f4f7f1"/>
+
+  <!-- ==================== BACK ==================== -->
+  <g id="back">
+    <text x="56" y="48" font-size="12" font-weight="700" fill="#14211b">← 返回公告板</text>
+  </g>
+
+  <!-- ==================== DETAIL HERO ==================== -->
+  <g id="detail-hero">
+    <rect x="56" y="70" width="1328" height="200" rx="20" fill="#fbfcfa" stroke="#e4e9e2"/>
+    <text x="720" y="112" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="#9aa69e">MR-20261106-001 · 市场部公告</text>
+    <text x="720" y="138" text-anchor="middle" font-size="11" font-weight="850" letter-spacing="2" fill="#2e7556">制造业</text>
+    <text x="720" y="182" text-anchor="middle" font-size="44" font-weight="850" letter-spacing="-1.2" fill="#14211b">非标制造 AI 来图报价助手</text>
+    <text x="720" y="218" text-anchor="middle" font-size="14" fill="#718078">面向机加工、钣金、非标自动化企业的报价员、工艺工程师和老板。</text>
+    <text x="720" y="240" text-anchor="middle" font-size="14" fill="#718078">产品不承诺全自动报价，而是用 AI 给出带依据的成本初稿，再由师傅复核。</text>
+  </g>
+
+  <!-- ==================== EVIDENCE ==================== -->
+  <g id="evidence">
+    <!-- row 1 -->
+    <g transform="translate(56,300)">
+      <rect width="658" height="152" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="17" y="32" font-size="12" font-weight="800" fill="#14211b">大致消费人数</text>
+      <text x="17" y="58" font-size="11" fill="#718078">全国规上工业企业 51.2 万家，专精特新中小企业</text>
+      <text x="17" y="76" font-size="11" fill="#718078">超 14 万家。若只转化后者的 0.1%–1%，约</text>
+      <text x="17" y="94" font-size="11" fill="#718078">140–1,400 家潜在客户。</text>
+    </g>
+    <g transform="translate(726,300)">
+      <rect width="658" height="152" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="17" y="32" font-size="12" font-weight="800" fill="#14211b">是否有市场</text>
+      <text x="17" y="58" font-size="11" fill="#718078">报价慢会丢单，报价错会亏损；已有来图报价</text>
+      <text x="17" y="76" font-size="11" fill="#718078">产品和公开价格，企业付费意愿已有信号。</text>
+    </g>
+    <!-- row 2 -->
+    <g transform="translate(56,464)">
+      <rect width="658" height="152" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="17" y="32" font-size="12" font-weight="800" fill="#14211b">能否赚钱</text>
+      <text x="17" y="58" font-size="11" fill="#718078">SaaS 1.2–3.6 万元/年；100 家客户、平均</text>
+      <text x="17" y="76" font-size="11" fill="#718078">2 万元年费，对应约 200 万元年收入情景。</text>
+    </g>
+    <g transform="translate(726,464)">
+      <rect width="658" height="152" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="17" y="32" font-size="12" font-weight="800" fill="#14211b">竞争对手</text>
+      <text x="17" y="58" font-size="11" fill="#718078">速加、蓝沃 AI、智能问问、寸铁 AI-CAM。</text>
+      <text x="17" y="76" font-size="11" fill="#718078">切口放在自有费率、历史成交价、成本依据</text>
+      <text x="17" y="94" font-size="11" fill="#718078">和本地部署。</text>
+    </g>
+    <!-- wide risk -->
+    <g transform="translate(56,628)">
+      <rect width="1328" height="100" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="17" y="32" font-size="12" font-weight="800" fill="#14211b">关键风险</text>
+      <text x="17" y="58" font-size="11" fill="#718078">工艺差异大，错误报价会造成损失；需要坚持 AI 初稿 + 人工确认，高风险结果必须交专业机构复核。</text>
+    </g>
+  </g>
+
+  <!-- ==================== TDD / RD PLAN ==================== -->
+  <g id="tdd-card">
+    <rect x="56" y="758" width="1328" height="300" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/>
+    <text x="80" y="792" font-size="11" font-weight="750" fill="#2e7556">研发部输出</text>
+    <text x="80" y="822" font-size="21" font-weight="800" letter-spacing="-0.5" fill="#14211b">非标制造 AI 来图报价助手 · 研发方案</text>
+
+    <line x1="80" y1="848" x2="1360" y2="848" stroke="#e4e9e2"/>
+    <!-- meta -->
+    <text x="80" y="876" font-size="11" font-weight="750" fill="#2e7556">交付时间</text>
+    <text x="80" y="902" font-size="13" fill="#14211b">6 周（MVP：图纸解析 + 报价初稿 + 人工复核台）</text>
+    <text x="80" y="924" font-size="11" font-weight="750" fill="#2e7556">研发费用</text>
+    <text x="80" y="950" font-size="13" fill="#14211b">约 ¥18 万（2 名工程师 × 6 周 + 本地模型调用）</text>
+
+    <line x1="80" y1="848" x2="80" y2="950" stroke="none"/>
+    <line x1="700" y1="848" x2="700" y2="950" stroke="#e4e9e2"/>
+    <text x="720" y="876" font-size="11" font-weight="750" fill="#2e7556">验证状态</text>
+    <text x="720" y="902" font-size="13" fill="#14211b">已批准 · 文档已产出</text>
+    <text x="720" y="924" font-size="11" font-weight="750" fill="#2e7556">下一步</text>
+    <text x="720" y="950" font-size="13" fill="#14211b">访谈 15 家工厂，拿到 200 份脱敏图纸</text>
+
+    <line x1="80" y1="970" x2="1360" y2="970" stroke="#e4e9e2"/>
+    <text x="80" y="1000" font-size="17" font-weight="800" fill="#14211b">TDD · 技术设计文档</text>
+    <text x="80" y="1026" font-size="12" fill="#536259">1. 图纸接入层：PDF/图片/STEP → 统一中间格式，支持本地部署与脱敏。</text>
+    <text x="80" y="1046" font-size="12" fill="#536259">2. 报价推理层：minicpm-v-4.6 多模态识别特征 → 成本初稿（材料/工时/费率）。</text>
+    <text x="80" y="1066" font-size="12" fill="#536259">3. 复核台：师傅可编辑、留痕；AI 初稿 + 人工确认双轨，错误可追溯。</text>
+  </g>
+
+  <!-- ==================== DISCUSSION ==================== -->
+  <g id="discussion">
+    <rect x="56" y="1088" width="1328" height="540" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/>
+    <!-- head -->
+    <rect x="56" y="1088" width="1328" height="54" rx="18" fill="#fbfcfa"/>
+    <line x1="56" y1="1142" x2="1384" y2="1142" stroke="#e4e9e2"/>
+    <text x="73" y="1122" font-size="15" font-weight="800" fill="#14211b">公告讨论区</text>
+    <text x="73" y="1138" font-size="10" fill="#718078">Enter 发送 · Shift+Enter 换行 · 输入 @ 指定讨论对象</text>
+
+    <!-- messages area -->
+    <g transform="translate(69,1156)">
+      <!-- msg 1 : 市场部 -->
+      <g>
+        <rect width="24" height="24" rx="8" fill="#e4ede5"/>
+        <text x="12" y="16" text-anchor="middle" font-size="9" font-weight="850" fill="#2e7556">市</text>
+        <rect x="34" width="560" height="64" rx="12" fill="#f2f5f1"/>
+        <rect x="34" y="0" width="8" height="8" fill="#f2f5f1"/>
+        <text x="46" y="20" font-size="9" font-weight="800" fill="#14211b">市场部</text>
+        <text x="46" y="38" font-size="10" fill="#536259">@老板，市场部初步判断：非标制造 AI 报价最值得先做，</text>
+        <text x="46" y="54" font-size="10" fill="#536259">建议先做 15 家工厂付费验证；研发部暂不介入，等你拍板。</text>
+      </g>
+
+      <!-- msg 2 : 老板 (me, right aligned) -->
+      <g transform="translate(0,80)">
+        <rect x="1284" width="24" height="24" rx="8" fill="#f3dec9"/>
+        <text x="1296" y="16" text-anchor="middle" font-size="9" font-weight="850" fill="#87563b">我</text>
+        <rect x="730" width="540" height="44" rx="12" fill="#e7f2e7"/>
+        <rect x="1262" y="0" width="8" height="8" fill="#e7f2e7"/>
+        <text x="1252" y="20" text-anchor="end" font-size="9" font-weight="800" fill="#14211b">老板</text>
+        <text x="742" y="38" font-size="10" fill="#36543f">批准。@研发部 介入，给出交付时间和费用。</text>
+      </g>
+
+      <!-- msg 3 : 研发部 -->
+      <g transform="translate(0,138)">
+        <rect width="24" height="24" rx="8" fill="#e4ede5"/>
+        <text x="12" y="16" text-anchor="middle" font-size="9" font-weight="850" fill="#2e7556">研</text>
+        <rect x="34" width="520" height="64" rx="12" fill="#f2f5f1"/>
+        <rect x="34" y="0" width="8" height="8" fill="#f2f5f1"/>
+        <text x="46" y="20" font-size="9" font-weight="800" fill="#14211b">研发部</text>
+        <text x="46" y="38" font-size="10" fill="#536259">收到。预计 6 周交付 MVP，研发费用约 18 万，</text>
+        <text x="46" y="54" font-size="10" fill="#536259">TDD 技术设计文档已同步到上方。</text>
+      </g>
+
+      <!-- msg 4 : 老板 follow up -->
+      <g transform="translate(0,218)">
+        <rect x="1284" width="24" height="24" rx="8" fill="#f3dec9"/>
+        <text x="1296" y="16" text-anchor="middle" font-size="9" font-weight="850" fill="#87563b">我</text>
+        <rect x="940" width="330" height="44" rx="12" fill="#e7f2e7"/>
+        <rect x="1262" y="0" width="8" height="8" fill="#e7f2e7"/>
+        <text x="1252" y="20" text-anchor="end" font-size="9" font-weight="800" fill="#14211b">老板</text>
+        <text x="952" y="38" font-size="10" fill="#36543f">@市场部 继续补充调研，先不触发研发。</text>
+      </g>
+
+      <!-- thinking agent status -->
+      <g transform="translate(0,276)">
+        <rect width="24" height="24" rx="8" fill="#e4ede5"/>
+        <text x="12" y="16" text-anchor="middle" font-size="9" font-weight="850" fill="#2e7556">市</text>
+        <rect x="34" width="300" height="36" rx="12" fill="#f2f5f1"/>
+        <rect x="34" y="0" width="8" height="8" fill="#f2f5f1"/>
+        <text x="46" y="16" font-size="9" font-weight="800" fill="#14211b">市场部</text>
+        <circle cx="52" cy="27" r="3" fill="#2e7556"/>
+        <text x="62" y="30" font-size="10" fill="#718078">正在思考，必要时查找资料…</text>
+      </g>
+    </g>
+
+    <!-- composer -->
+    <g transform="translate(56,1510)">
+      <line x1="17" y1="0" x2="1311" y2="0" stroke="#e4e9e2"/>
+      <rect x="17" y="14" width="1190" height="62" rx="10" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="30" y="42" font-size="10" fill="#9aa69e">输入 @ 指定市场部、研发部或老板…</text>
+      <!-- mention menu -->
+      <rect x="22" y="-52" width="266" height="40" rx="10" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <rect x="30" y="-44" width="74" height="24" rx="7" fill="#f3f7f2" stroke="#e4e9e2"/>
+      <text x="67" y="-28" text-anchor="middle" font-size="10" font-weight="800" fill="#2e7556">@市场部</text>
+      <rect x="110" y="-44" width="74" height="24" rx="7" fill="#f3f7f2" stroke="#e4e9e2"/>
+      <text x="147" y="-28" text-anchor="middle" font-size="10" font-weight="800" fill="#2e7556">@研发部</text>
+      <rect x="190" y="-44" width="64" height="24" rx="7" fill="#f3f7f2" stroke="#e4e9e2"/>
+      <text x="222" y="-28" text-anchor="middle" font-size="10" font-weight="800" fill="#2e7556">@老板</text>
+      <!-- send button -->
+      <rect x="1217" y="14" width="94" height="62" rx="11" fill="#183b2d" stroke="#24583f"/>
+      <text x="1240" y="49" font-size="12" font-weight="750" fill="#f7fff9">发送</text>
+      <path d="M1286 38 l12 6 -12 6 z" fill="#f7fff9"/>
+    </g>
+  </g>
+
+  <!-- frame label -->
+  <g transform="translate(56,1640)">
+    <text x="0" y="0" font-size="10" font-weight="800" letter-spacing="1.5" fill="#9aa69e">FRAME · DETAIL / 公告详情</text>
+    <text x="0" y="16" font-size="10" fill="#718078">1440 × 1660 · 对应 App.jsx → Detail 视图（证据 + 研发 TDD + 讨论区）</text>
+  </g>
+</svg>

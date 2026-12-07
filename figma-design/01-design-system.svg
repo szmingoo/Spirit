@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1820" viewBox="0 0 1440 1820" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <!-- ==================== BACKGROUND ==================== -->
+  <rect width="1440" height="1820" fill="#f4f7f1"/>
+
+  <!-- ==================== HEADER BAR ==================== -->
+  <g id="header">
+    <rect width="1440" height="92" fill="#183b2d"/>
+    <rect x="80" y="26" width="40" height="40" rx="13" fill="#cfe8d8"/>
+    <text x="100" y="53" text-anchor="middle" font-size="18" font-weight="900" fill="#183b2d">S</text>
+    <text x="136" y="44" font-size="19" font-weight="850" letter-spacing="-0.5" fill="#ffffff">Spirit</text>
+    <text x="136" y="62" font-size="10" letter-spacing="2" fill="#9db9a9">DESIGN SYSTEM · V1.0</text>
+    <text x="1360" y="55" text-anchor="end" font-size="11" font-weight="700" fill="#e5f3ea">AI Company 公告工作台</text>
+  </g>
+
+  <!-- ==================== PAGE TITLE ==================== -->
+  <g id="page-title">
+    <text x="80" y="150" font-size="11" font-weight="850" letter-spacing="2.5" fill="#2e7556">FOUNDATIONS</text>
+    <text x="80" y="200" font-size="48" font-weight="850" letter-spacing="-1.5" fill="#14211b">Design System</text>
+    <text x="80" y="226" font-size="13" fill="#718078">统一的色彩、字体、间距与组件语言 —— 来自 frontend/src/styles.css</text>
+  </g>
+
+  <!-- ==================== SECTION 1 : COLOR ==================== -->
+  <g id="colors">
+    <text x="80" y="290" font-size="13" font-weight="850" letter-spacing="-0.3" fill="#14211b">01 · 色彩 Color</text>
+    <rect x="80" y="302" width="56" height="2" fill="#cfe8d8"/>
+
+    <!-- brand swatches -->
+    <g transform="translate(80,330)">
+      <rect width="150" height="110" rx="12" fill="#183b2d"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#ffffff">moss</text>
+      <text x="14" y="100" font-size="9" fill="#9db9a9">#183b2d</text>
+    </g>
+    <g transform="translate(240,330)">
+      <rect width="150" height="110" rx="12" fill="#2e7556"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#ffffff">mint-deep</text>
+      <text x="14" y="100" font-size="9" fill="#cfe8d8">#2e7556</text>
+    </g>
+    <g transform="translate(400,330)">
+      <rect width="150" height="110" rx="12" fill="#cfe8d8"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#183b2d">mint</text>
+      <text x="14" y="100" font-size="9" fill="#2e7556">#cfe8d8</text>
+    </g>
+    <g transform="translate(560,330)">
+      <rect width="150" height="110" rx="12" fill="#14211b"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#ffffff">ink</text>
+      <text x="14" y="100" font-size="9" fill="#718078">#14211b</text>
+    </g>
+    <g transform="translate(720,330)">
+      <rect width="150" height="110" rx="12" fill="#718078"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#ffffff">muted</text>
+      <text x="14" y="100" font-size="9" fill="#e4e9e2">#718078</text>
+    </g>
+    <g transform="translate(880,330)">
+      <rect width="150" height="110" rx="12" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#14211b">paper</text>
+      <text x="14" y="100" font-size="9" fill="#718078">#fbfcfa</text>
+    </g>
+    <g transform="translate(1040,330)">
+      <rect width="150" height="110" rx="12" fill="#f4f7f1" stroke="#e4e9e2"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#14211b">canvas</text>
+      <text x="14" y="100" font-size="9" fill="#718078">#f4f7f1</text>
+    </g>
+    <g transform="translate(1200,330)">
+      <rect width="150" height="110" rx="12" fill="#e4e9e2"/>
+      <text x="14" y="86" font-size="11" font-weight="800" fill="#14211b">line</text>
+      <text x="14" y="100" font-size="9" fill="#718078">#e4e9e2</text>
+    </g>
+
+    <!-- category accents -->
+    <text x="80" y="490" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">CATEGORY ACCENTS</text>
+    <g transform="translate(80,504)">
+      <circle cx="10" cy="10" r="6" fill="#2e7556"/>
+      <text x="24" y="14" font-size="11" font-weight="700" fill="#14211b">制造业 #2e7556</text>
+    </g>
+    <g transform="translate(250,504)">
+      <circle cx="10" cy="10" r="6" fill="#4189a8"/>
+      <text x="24" y="14" font-size="11" font-weight="700" fill="#14211b">跨境电商 #4189a8</text>
+    </g>
+    <g transform="translate(420,504)">
+      <circle cx="10" cy="10" r="6" fill="#7264bd"/>
+      <text x="24" y="14" font-size="11" font-weight="700" fill="#14211b">本地服务 #7264bd</text>
+    </g>
+  </g>
+
+  <!-- ==================== SECTION 2 : TYPOGRAPHY ==================== -->
+  <g id="typography">
+    <text x="80" y="580" font-size="13" font-weight="850" letter-spacing="-0.3" fill="#14211b">02 · 字体排印 Typography</text>
+    <rect x="80" y="592" width="56" height="2" fill="#cfe8d8"/>
+    <text x="80" y="616" font-size="10" fill="#718078">Inter · PingFang SC · Microsoft YaHei</text>
+
+    <!-- type specimens -->
+    <g transform="translate(80,650)">
+      <text x="0" y="6" font-size="9" font-weight="700" letter-spacing="1" fill="#718078">H1 / 58 / -0.065em</text>
+      <text x="0" y="68" font-size="56" font-weight="850" letter-spacing="-1.6" fill="#14211b">把市场信号，变成下一步动作</text>
+    </g>
+    <g transform="translate(760,650)">
+      <text x="0" y="6" font-size="9" font-weight="700" letter-spacing="1" fill="#718078">EYEBROW / 11 / 850</text>
+      <text x="0" y="40" font-size="11" font-weight="850" letter-spacing="2" fill="#2e7556">MARKET INTELLIGENCE · 25 NOV 2026</text>
+      <text x="0" y="86" font-size="9" font-weight="700" letter-spacing="1" fill="#718078">H2 / 21 / -0.04em</text>
+      <text x="0" y="116" font-size="21" font-weight="800" letter-spacing="-0.5" fill="#14211b">市场部公告</text>
+    </g>
+
+    <g transform="translate(80,770)">
+      <text x="0" y="0" font-size="9" font-weight="700" letter-spacing="1" fill="#718078">BODY / 13 / 1.75</text>
+      <text x="0" y="24" font-size="13" fill="#718078">面向机加工、钣金、非标自动化企业的报价员、工艺工程师和老板。</text>
+      <text x="0" y="46" font-size="13" fill="#718078">产品不承诺全自动报价，而是用 AI 给出带依据的成本初稿，再由师傅复核。</text>
+    </g>
+    <g transform="translate(760,770)">
+      <text x="0" y="0" font-size="9" font-weight="700" letter-spacing="1" fill="#718078">CAPTION / 10</text>
+      <text x="0" y="24" font-size="10" fill="#9aa69e">MR-20261106-001 · 市场部公告</text>
+    </g>
+  </g>
+
+  <!-- ==================== SECTION 3 : SPACING / RADIUS / SHADOW ==================== -->
+  <g id="space-radius-shadow">
+    <text x="80" y="880" font-size="13" font-weight="850" letter-spacing="-0.3" fill="#14211b">03 · 间距 / 圆角 / 阴影</text>
+    <rect x="80" y="892" width="56" height="2" fill="#cfe8d8"/>
+
+    <!-- spacing scale -->
+    <text x="80" y="926" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">SPACING SCALE (px)</text>
+    <g transform="translate(80,940)">
+      <g><rect x="0" y="0" width="4" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">4</text></g>
+      <g transform="translate(40,0)"><rect width="8" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">8</text></g>
+      <g transform="translate(88,0)"><rect width="12" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">12</text></g>
+      <g transform="translate(148,0)"><rect width="16" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">16</text></g>
+      <g transform="translate(224,0)"><rect width="24" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">24</text></g>
+      <g transform="translate(328,0)"><rect width="34" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">34</text></g>
+      <g transform="translate(442,0)"><rect width="56" height="40" fill="#2e7556"/><text x="0" y="60" font-size="9" fill="#718078">56</text></g>
+    </g>
+
+    <!-- radius scale -->
+    <text x="760" y="926" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">BORDER RADIUS (px)</text>
+    <g transform="translate(760,936)">
+      <g><rect width="46" height="46" rx="8" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">8</text></g>
+      <g transform="translate(70,0)"><rect width="46" height="46" rx="10" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">10</text></g>
+      <g transform="translate(140,0)"><rect width="46" height="46" rx="12" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">12</text></g>
+      <g transform="translate(210,0)"><rect width="46" height="46" rx="15" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">15</text></g>
+      <g transform="translate(280,0)"><rect width="46" height="46" rx="18" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">18</text></g>
+      <g transform="translate(350,0)"><rect width="46" height="46" rx="20" fill="#fbfcfa" stroke="#e4e9e2"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">20</text></g>
+      <g transform="translate(420,0)"><rect width="46" height="46" rx="999" fill="#cfe8d8"/><text x="23" y="68" text-anchor="middle" font-size="9" fill="#718078">pill</text></g>
+    </g>
+
+    <!-- shadow -->
+    <text x="80" y="1060" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">SHADOW — CARD HOVER</text>
+    <g transform="translate(80,1072)">
+      <rect width="300" height="92" rx="16" fill="#fbfcfa" stroke="#e4e9e2"/>
+      <rect x="4" y="6" width="300" height="92" rx="16" fill="#183b2d" opacity="0.08"/>
+      <text x="20" y="40" font-size="11" font-weight="800" fill="#14211b">--shadow</text>
+      <text x="20" y="60" font-size="9" fill="#718078">0 18px 60px rgba(44,76,57,.11)</text>
+    </g>
+  </g>
+
+  <!-- ==================== SECTION 4 : COMPONENTS ==================== -->
+  <g id="components">
+    <text x="80" y="1230" font-size="13" font-weight="850" letter-spacing="-0.3" fill="#14211b">04 · 组件 Components</text>
+    <rect x="80" y="1242" width="56" height="2" fill="#cfe8d8"/>
+
+    <!-- buttons -->
+    <text x="80" y="1276" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">BUTTONS</text>
+    <g transform="translate(80,1288)">
+      <rect width="120" height="40" rx="10" fill="#cfe8d8"/>
+      <text x="60" y="25" text-anchor="middle" font-size="11" font-weight="850" fill="#183b2d">批准 · Primary</text>
+    </g>
+    <g transform="translate(220,1288)">
+      <rect width="140" height="40" rx="10" fill="#183b2d" opacity="0.12"/>
+      <rect width="140" height="40" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+      <rect width="140" height="40" rx="10" fill="#183b2d"/>
+      <text x="70" y="25" text-anchor="middle" font-size="11" font-weight="850" fill="#e2f1e7">继续补充调研</text>
+    </g>
+    <g transform="translate(380,1288)">
+      <rect width="100" height="40" rx="11" fill="#183b2d"/>
+      <text x="42" y="25" font-size="12" font-weight="750" fill="#f7fff9">发送</text>
+      <path d="M74 20 l10 5 -10 5 z" fill="#f7fff9"/>
+    </g>
+    <g transform="translate(500,1288)">
+      <rect width="120" height="40" rx="11" fill="#e4ece5" stroke="#d5e0d7"/>
+      <text x="60" y="25" text-anchor="middle" font-size="12" font-weight="750" fill="#8b9c90">发送 (禁用)</text>
+    </g>
+
+    <!-- tags & status -->
+    <text x="80" y="1370" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">TAGS &amp; STATUS</text>
+    <g transform="translate(80,1382)">
+      <rect width="84" height="26" rx="999" fill="#2e7556" opacity="0.1"/>
+      <circle cx="14" cy="13" r="3" fill="#2e7556"/>
+      <text x="24" y="17" font-size="10" font-weight="850" fill="#2e7556">制造业</text>
+    </g>
+    <g transform="translate(180,1382)">
+      <rect width="118" height="26" rx="999" fill="#4189a8" opacity="0.1"/>
+      <circle cx="14" cy="13" r="3" fill="#4189a8"/>
+      <text x="24" y="17" font-size="10" font-weight="850" fill="#4189a8">跨境电商</text>
+    </g>
+    <g transform="translate(314,1382)">
+      <rect width="78" height="26" rx="999" fill="#7264bd" opacity="0.1"/>
+      <circle cx="14" cy="13" r="3" fill="#7264bd"/>
+      <text x="24" y="17" font-size="10" font-weight="850" fill="#7264bd">本地服务</text>
+    </g>
+    <g transform="translate(410,1382)">
+      <rect width="120" height="26" rx="999" fill="#e6f3e9" stroke="#d5ead9"/>
+      <circle cx="16" cy="13" r="3.5" fill="#2e7556"/>
+      <text x="28" y="17" font-size="11" font-weight="750" fill="#2e7556">PostgreSQL 在线</text>
+    </g>
+
+    <!-- metric card -->
+    <text x="80" y="1450" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">METRIC CARD</text>
+    <g transform="translate(80,1462)">
+      <rect width="180" height="88" rx="15" fill="#ffffff" fill-opacity="0.7" stroke="#e4e9e2"/>
+      <text x="16" y="28" font-size="11" fill="#718078">市场公告</text>
+      <text x="16" y="62" font-size="24" font-weight="800" letter-spacing="-1" fill="#14211b">03</text>
+      <text x="16" y="80" font-size="10" fill="#718078">已完成调研</text>
+    </g>
+
+    <!-- mini stat -->
+    <text x="300" y="1450" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">MINI STAT</text>
+    <g transform="translate(300,1462)">
+      <rect width="120" height="58" rx="10" fill="#f1f5f0"/>
+      <text x="12" y="26" font-size="13" font-weight="800" fill="#14211b">14万+</text>
+      <text x="12" y="44" font-size="9" fill="#718078">专精特新企业池</text>
+    </g>
+
+    <!-- avatar -->
+    <text x="450" y="1450" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">AVATAR</text>
+    <g transform="translate(450,1462)">
+      <rect width="28" height="28" rx="9" fill="#e4ede5"/>
+      <text x="14" y="18" text-anchor="middle" font-size="9" font-weight="850" fill="#2e7556">市</text>
+      <rect x="44" width="28" height="28" rx="9" fill="#f3dec9"/>
+      <text x="58" y="18" text-anchor="middle" font-size="9" font-weight="850" fill="#87563b">我</text>
+    </g>
+
+    <!-- chat bubbles -->
+    <text x="80" y="1590" font-size="10" font-weight="800" letter-spacing="1.5" fill="#718078">CHAT BUBBLES</text>
+    <g transform="translate(80,1602)">
+      <rect width="26" height="26" rx="8" fill="#e4ede5"/>
+      <text x="13" y="17" text-anchor="middle" font-size="9" font-weight="850" fill="#2e7556">市</text>
+      <rect x="36" width="260" height="56" rx="12" fill="#f2f5f1"/>
+      <rect x="36" y="0" width="8" height="8" fill="#f2f5f1"/>
+      <text x="48" y="18" font-size="9" font-weight="800" fill="#14211b">市场部</text>
+      <text x="48" y="36" font-size="10" fill="#536259">@老板，初步判断最值得先做，</text>
+      <text x="48" y="50" font-size="10" fill="#536259">建议先做 15 家工厂付费验证。</text>
+    </g>
+    <g transform="translate(80,1670)">
+      <rect x="320" width="26" height="26" rx="8" fill="#f3dec9"/>
+      <text x="333" y="17" text-anchor="middle" font-size="9" font-weight="850" fill="#87563b">我</text>
+      <rect x="46" width="260" height="44" rx="12" fill="#e7f2e7"/>
+      <rect x="298" y="0" width="8" height="8" fill="#e7f2e7"/>
+      <text x="58" y="18" font-size="9" font-weight="800" fill="#14211b">老板</text>
+      <text x="58" y="36" font-size="10" fill="#36543f">批准。研发部介入，给出交付时间和费用。</text>
+    </g>
+  </g>
+
+  <!-- ==================== FOOTER ==================== -->
+  <g id="footer">
+    <rect y="1770" width="1440" height="50" fill="#183b2d"/>
+    <text x="80" y="1800" font-size="10" fill="#9db9a9">Spirit Design System · generated from frontend/src/styles.css · 拖入 Figma 即可编辑</text>
+    <text x="1360" y="1800" text-anchor="end" font-size="10" fill="#9db9a9">1440 × 1820</text>
+  </g>
+</svg>

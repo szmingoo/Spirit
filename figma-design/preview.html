@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Spirit · Figma 设计稿预览</title>
+<style>
+  :root{--ink:#14211b;--muted:#718078;--moss:#183b2d;--mint-deep:#2e7556;--mint:#cfe8d8;--canvas:#f4f7f1;--line:#e4e9e2;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--canvas);color:var(--ink)}
+  header{background:var(--moss);color:#fff;padding:28px 40px}
+  header .row{display:flex;align-items:center;gap:14px}
+  .mark{width:42px;height:42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-weight:900;color:var(--moss);font-size:18px}
+  header h1{margin:6px 0 4px;font-size:26px;letter-spacing:-.5px}
+  header p{margin:0;color:#9db9a9;font-size:13px}
+  main{max-width:1320px;margin:0 auto;padding:32px 24px 80px}
+  .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--mint-deep);border-radius:12px;padding:16px 20px;margin-bottom:28px;font-size:13px;line-height:1.8;color:var(--muted)}
+  .note b{color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 0}
+  .step{background:var(--canvas);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .step .n{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--mint-deep);color:#fff;text-align:center;line-height:20px;font-size:11px;font-weight:800;margin-right:6px}
+  .step b{font-size:12px;color:var(--ink)}
+  .frame{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:24px;box-shadow:0 8px 30px rgba(44,76,57,.06)}
+  .frame h2{margin:0 0 4px;font-size:16px}
+  .frame .meta{color:var(--muted);font-size:11px;margin:0 0 14px}
+  .frame img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .dl{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;color:var(--mint-deep)}
+  code{background:#eef3ee;padding:2px 6px;border-radius:5px;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div class="mark">S</div>
+    <div>
+      <h1>Spirit AI Company 公告工作台 · Figma 设计稿</h1>
+      <p>基于 frontend/src/styles.css 与 fallbackData 生成的高保真矢量画板</p>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="note">
+    <b>如何导入 Figma：</b>Figma REST API 仅支持读取设计内容（<code>file_content:read</code>），无法通过令牌直接创建设计节点。因此设计稿以标准 SVG 交付——Figma 能把 SVG 的 <code>&lt;rect&gt;</code>/<code>&lt;text&gt;</code> 等元素转为可编辑的矢量图层与文本图层，完整保留颜色、字体与布局。
+    <div class="steps">
+      <div class="step"><span class="n">1</span><b>打开 Figma</b><br/>新建一个 Design 文件</div>
+      <div class="step"><span class="n">2</span><b>拖入 SVG</b><br/>把下方 3 个 <code>.svg</code> 文件拖进画布（可一次全选拖入）</div>
+      <div class="step"><span class="n">3</span><b>即可编辑</b><br/>文字、形状、颜色均为独立图层，可直接修改</div>
+    </div>
+  </div>
+
+  <section class="frame">
+    <h2>01 · Design System（设计规范）</h2>
+    <p class="meta">1440 × 1820 · 色彩 / 字体 / 间距 / 圆角 / 阴影 / 组件</p>
+    <img src="01-design-system.svg" alt="design system"/>
+    <a class="dl" href="01-design-system.svg" download>↓ 下载 01-design-system.svg</a>
+  </section>
+
+  <section class="frame">
+    <h2>02 · Home（公告板首页）</h2>
+    <p class="meta">1440 × 860 · Hero / 指标 / 筛选 / 公告卡片网格</p>
+    <img src="02-home.svg" alt="home"/>
+    <a class="dl" href="02-home.svg" download>↓ 下载 02-home.svg</a>
+  </section>
+
+  <section class="frame">
+    <h2>03 · Detail（公告详情页）</h2>
+    <p class="meta">1440 × 1660 · 详情头 / 调研证据 / 研发 TDD 方案 / 三方讨论区</p>
+    <img src="03-detail.svg" alt="detail"/>
+    <a class="dl" href="03-detail.svg" download>↓ 下载 03-detail.svg</a>
+  </section>
+</main>
+</body>
+</html>
