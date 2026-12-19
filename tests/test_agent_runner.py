@@ -51,6 +51,20 @@ class LocalModelTests(unittest.TestCase):
         self.assertNotIn("response_format", planner)
         self.assertNotIn("tools", payload)
 
+    def test_disabled_guardrails_skip_policy_and_regeneration(self):
+        answer = {**ANSWER, "response": "调研资料还不完整。"}
+        env = {"OPENAI_BASE_URL": "http://localhost:1234/v1", "SPIRIT_GUARDRAILS_ENABLED": "0"}
+        with patch.dict(os.environ, env, clear=True), \
+                patch("webapp.agent_runner._call_llm_api", return_value=json.dumps(answer)) as model, \
+                patch("webapp.output_guards.Guard") as guard:
+            result = run_department("市场部", "完整调研", require_research=True)
+
+        model.assert_called_once()
+        guard.assert_not_called()
+        self.assertEqual(answer["response"], result["response"])
+        self.assertEqual("skipped", result["guardrails"]["status"])
+        self.assertIsNone(result["guardrails"]["passed"])
+
     def test_search_and_read_results_are_fed_back_before_structured_final_answer(self):
         answer = copy.deepcopy(ANSWER)
         answer["response"] = "@老板，根据读取的官方文档，LM Studio 支持工具调用。"

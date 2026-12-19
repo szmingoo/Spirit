@@ -59,7 +59,9 @@ docker compose --env-file .env.docker exec spirit-backend python -m webapp.serve
 
 然后访问 `http://127.0.0.1:4173/`。详细说明见 [`docs/POSTGRES.md`](D:/Spirit/docs/POSTGRES.md)。
 
-本地模型先按需调用 `search_web` 搜索、`read_webpage` 阅读原文，再使用 JSON Schema 生成最终结果（最多 8192 token），继续经过 Guardrails 校验。来源只能引用本次成功读取的网页；搜索摘要不能代替原文。每次部门任务最多调用网页工具 6 次、收集 4 轮，工具失败会返回模型说明原因，不会伪造检索结果。当前模型需支持标准 `tool_calls`。电脑重启后需确认 LM Studio API 已启动且模型已加载。
+本地模型先按需调用 `search_web` 搜索、`read_webpage` 阅读原文，再使用 JSON Schema 生成最终结果（最多 8192 token）。来源只能引用本次成功读取的网页；搜索摘要不能代替原文。每次部门任务最多调用网页工具 6 次、收集 4 轮，工具失败会返回模型说明原因，不会伪造检索结果。当前模型需支持标准 `tool_calls`。电脑重启后需确认 LM Studio API 已启动且模型已加载。
+
+在 `.env.docker` 中将 `SPIRIT_GUARDRAILS_ENABLED` 设为 `0` 可关闭 Guardrails AI 校验，设为 `1` 可开启（默认）。修改后运行 `docker compose --env-file .env.docker up -d --no-deps spirit-backend` 应用配置。直接用 Python 启动时，设置同名环境变量后重启后端。
 
 网页读取支持 HTML 和纯文本，不执行网页 JavaScript，不登录网站，不下载 PDF。Docker 构建支持把本机已信任的 HTTPS 代理根证书以 PEM `.crt` 文件放入 `webapp/certs/` 后重建；这些本机证书不会提交到 Git，TLS 证书验证保持开启。
 
@@ -69,7 +71,7 @@ docker compose --env-file .env.docker exec spirit-backend python -m webapp.serve
 - 点击卡片进入对应的调研结果详情页，包含消费人数口径、市场判断、盈利情景、竞争对手、风险和来源。
 - 详情页提供市场部 / 研发部 / 老板三方讨论区；正常运行时消息写入 PostgreSQL，数据库离线时不会假装保存。
 - Enter 发送，Shift+Enter 换行；老板的消息先保存并显示，部门在后台分析和回复，期间可继续输入。
-- Guardrails AI 在部门输出入库前校验结构、公开来源和方案完整性；不通过时重试一次，仍不通过则提示失败并保留老板消息。
+- 启用 Guardrails AI 后，部门输出入库前会校验结构、公开来源和方案完整性。校验失败时重试一次，仍失败则提示失败并保留老板消息。
 - 老板用 `@市场部` 或 `@研发部` 提问时，对应部门 Agent 会先结合公告上下文检索公开网页，再给出结论和来源；研发部仍只在老板审批后介入。
 - 老板批准后，首页卡片显示“已审核”；研发 Agent 给出交付时间、费用和 TDD 技术设计文档，保存到 PostgreSQL 并在详情页展示。流程在文档产出后结束。
 - 市场部每天北京时间 08:00 自动调研 3 个 2C/2B/2G 软件机会，生成公告并在讨论区给老板发送简短汇报；今天也可调用 `/api/workflows/daily-market-research` 立即补跑。

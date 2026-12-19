@@ -119,14 +119,18 @@ class DepartmentPolicy(Validator):
 
 
 def validate_output(raw_output: str, *, role: str, require_research: bool = False,
-                    require_plan: bool = False, require_cycle: bool = False) -> tuple[dict[str, Any], dict[str, Any]]:
-    """Validate locally; re-asks are handled by our existing department runner."""
-    # Instances are per-call, because Guard retains mutable validation history.
+                    require_plan: bool = False, require_cycle: bool = False,
+                    enabled: bool = True) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Parse the department response and run Guardrails when enabled."""
     try:
         checked = DepartmentOutput.model_validate_json(raw_output).model_dump()
     except ValidationError as exc:
         errors = [".".join(map(str, item["loc"])) + ": " + item["type"] for item in exc.errors()]
         raise OutputRejected(errors[:8]) from exc
+    if not enabled:
+        return checked, {"framework": "guardrails-ai", "status": "skipped", "passed": None,
+                         "checks": ["pydantic_schema"]}
+    # Instances are per-call, because Guard retains mutable validation history.
     structure = Guard(output_schema=DepartmentOutput.model_json_schema(), use_server=False)
     structure.configure(allow_metrics_collection=False)
     outcome = structure.parse(raw_output, num_reasks=0)

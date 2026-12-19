@@ -217,6 +217,7 @@ def _instructions(role: str, prompt: str, *, web_search: bool) -> str:
 def run_department(role: str, prompt: str, *, require_research: bool = False,
                    require_plan: bool = False, require_cycle: bool = False) -> dict[str, Any]:
     timeout = int(os.getenv("SPIRIT_AGENT_TIMEOUT", "600" if require_research else "240"))
+    guardrails_enabled = os.getenv("SPIRIT_GUARDRAILS_ENABLED", "1").strip() != "0"
     llm = _llm_api_config()
     web_tools = WebTools() if llm else None
     if llm:
@@ -241,7 +242,8 @@ def run_department(role: str, prompt: str, *, require_research: bool = False,
         executor_label = "codex"
     deadline = time.monotonic() + timeout
     rejected = []
-    for attempt in range(1, 3):
+    max_attempts = 2 if guardrails_enabled else 1
+    for attempt in range(1, max_attempts + 1):
         remaining = deadline - time.monotonic()
         if remaining <= 0:
             raise DepartmentUnavailable("部门 Agent 暂时不可用或超时，请稍后重试")
@@ -249,15 +251,17 @@ def run_department(role: str, prompt: str, *, require_research: bool = False,
         try:
             answer, audit = validate_output(raw, role=role,
                                             require_research=require_research, require_plan=require_plan,
-                                            require_cycle=require_cycle)
+                                            require_cycle=require_cycle, enabled=guardrails_enabled)
             if web_tools is not None:
                 web_tools.check_sources(answer)
                 audit["checks"].append("read_source_provenance")
                 audit["web_tools"] = {"calls": web_tools.calls, "read_urls": sorted(web_tools.read_urls)}
         except (OutputRejected, WebToolError) as exc:
+            if not guardrails_enabled:
+                raise DepartmentUnavailable(f"部门 Agent 输出无法使用：{exc}") from exc
             errors = exc.errors if isinstance(exc, OutputRejected) else [str(exc)]
             rejected.append({"attempt": attempt, "errors": errors})
-            if attempt == 2:
+            if attempt == max_attempts:
                 raise DepartmentOutputBlocked({"framework": "guardrails-ai", "passed": False,
                                                "attempts": attempt, "rejections": rejected}) from exc
             # Regenerate from the original task plus validation feedback.

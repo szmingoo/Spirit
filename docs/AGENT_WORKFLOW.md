@@ -41,7 +41,7 @@
 
 ## 讨论规则
 
-老板在公告详情页向部门提问时，后端在同一事务保存老板消息与 `agent_reply_jobs`，立即返回 `201`。后台工作线程调用 LangGraph，回复通过 Guardrails 后再单独保存。前端轮询任务状态和新消息；失败时保留问题并支持重试回复。队列持久化在 PostgreSQL，进程重启后恢复未完成任务。单个数据库的 worker 使用 PostgreSQL advisory lock，避免多进程重复领取。
+老板在公告详情页向部门提问时，后端在同一事务保存老板消息与 `agent_reply_jobs`，立即返回 `201`。后台工作线程调用 LangGraph，按配置完成校验后单独保存回复。前端轮询任务状态和新消息；失败时保留问题并支持重试回复。队列持久化在 PostgreSQL，进程重启后恢复未完成任务。单个数据库的 worker 使用 PostgreSQL advisory lock，避免多进程重复领取。
 
 首次进入空讨论区，通过幂等的 `POST /api/announcements/:id/brief` 从当前公告提炼市场部简报并保存。刷新不会重复插入。清空讨论后不再回退显示内置假对话。
 
@@ -57,6 +57,8 @@ Enter 发送，Shift+Enter 换行，中文输入法选词中的 Enter 不发送�
 不设置 TDD 二次审核门、编码按钮或自动编码动作。再次点击批准不会重复生成文档和消息。
 
 ## Guardrails AI
+
+`SPIRIT_GUARDRAILS_ENABLED=1` 启用以下规则。设为 `0` 时跳过 Guardrails AI 校验和它触发的重新生成，审计记录为 `skipped`。后端仍解析模型的结构化 JSON，LM Studio 路径仍核对引用是否来自本次成功读取的网页。
 
 使用 `guardrails-ai==0.11.0`，在后端进程中运行；校验在本机进行，不需要 Guardrails 云服务。`webapp/output_guards.py` 是结构与业务规则的唯一来源，LM Studio 请求中的 JSON Schema 和兼容 Codex 路径的输出 schema 从同一组 Pydantic 模型生成。
 
