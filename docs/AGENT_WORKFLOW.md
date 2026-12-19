@@ -58,7 +58,7 @@ Enter 发送，Shift+Enter 换行，中文输入法选词中的 Enter 不发送�
 
 ## Guardrails AI
 
-`SPIRIT_GUARDRAILS_ENABLED=1` 启用以下规则。设为 `0` 时跳过 Guardrails AI 校验和它触发的重新生成，审计记录为 `skipped`。后端仍解析模型的结构化 JSON，LM Studio 路径仍核对引用是否来自本次成功读取的网页。
+`SPIRIT_GUARDRAILS_ENABLED=1` 启用以下规则。设为 `0` 时跳过 Guardrails AI 校验和它触发的重新生成，审计记录为 `skipped`。后端仍解析模型的结构化 JSON。LM Studio 路径会从 `sources` 移除未经本次读取的网页引用，并保留回复正文。
 
 使用 `guardrails-ai==0.11.0`，在后端进程中运行；校验在本机进行，不需要 Guardrails 云服务。`webapp/output_guards.py` 是结构与业务规则的唯一来源，LM Studio 请求中的 JSON Schema 和兼容 Codex 路径的输出 schema 从同一组 Pydantic 模型生成。
 

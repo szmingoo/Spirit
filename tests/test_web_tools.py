@@ -82,6 +82,16 @@ class PublicWebTests(unittest.TestCase):
         self.assertEqual("https://example.com/report", result["url"])
         self.assertFalse(result["truncated"])
 
+    def test_reader_encodes_unicode_url_without_encoding_existing_escapes_again(self):
+        url = "https://example.com/报价%20表?套餐=团队版&seats=8"
+        encoded = ("https://example.com/%E6%8A%A5%E4%BB%B7%20%E8%A1%A8"
+                   "?%E5%A5%97%E9%A4%90=%E5%9B%A2%E9%98%9F%E7%89%88&seats=8")
+        with patch("webapp.web_tools.urllib.request.build_opener") as opener:
+            opener.return_value.open.return_value = webpage_response(b"pricing", url=encoded)
+            result = read_webpage(url)
+        self.assertEqual(encoded, opener.return_value.open.call_args.args[0].full_url)
+        self.assertEqual(encoded, result["url"])
+
     def test_reader_limits_text_and_rejects_non_web_or_oversized_content(self):
         with patch("webapp.web_tools.urllib.request.build_opener") as opener:
             opener.return_value.open.return_value = webpage_response(b"abcdef", content_type="text/plain")

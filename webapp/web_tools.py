@@ -82,7 +82,9 @@ def normalize_url(url: str) -> str:
         authority = f"[{host}]" if ":" in host else host
         if parsed.port and parsed.port != (443 if parsed.scheme == "https" else 80):
             authority += f":{parsed.port}"
-        return urllib.parse.urlunsplit((parsed.scheme, authority, parsed.path or "/", parsed.query, ""))
+        path = urllib.parse.quote(parsed.path or "/", safe="/%:@!$&'()*+,;=[]")
+        query = urllib.parse.quote(parsed.query, safe="/?%:@!$&'()*+,;=[]")
+        return urllib.parse.urlunsplit((parsed.scheme, authority, path, query, ""))
     except (ValueError, UnicodeError) as exc:
         if isinstance(exc, WebToolError):
             raise
@@ -316,7 +318,18 @@ class WebTools:
         record["error"] = message
         return {"error": message}
 
-    def check_sources(self, answer: dict[str, Any]) -> None:
+    def check_sources(self, answer: dict[str, Any], *, discard_unread: bool = False) -> int:
+        verified = []
         for source in answer["sources"]:
-            if normalize_url(source["url"]) not in self.read_urls:
-                raise WebToolError("sources 只能引用本次 read_webpage 成功读取的网页，请先读取来源再回答")
+            try:
+                if normalize_url(source["url"]) not in self.read_urls:
+                    raise WebToolError("sources 只能引用本次 read_webpage 成功读取的网页，请先读取来源再回答")
+            except WebToolError:
+                if not discard_unread:
+                    raise
+            else:
+                verified.append(source)
+        discarded = len(answer["sources"]) - len(verified)
+        if discarded:
+            answer["sources"] = verified
+        return discarded

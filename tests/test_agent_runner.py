@@ -65,6 +65,27 @@ class LocalModelTests(unittest.TestCase):
         self.assertEqual("skipped", result["guardrails"]["status"])
         self.assertIsNone(result["guardrails"]["passed"])
 
+    def test_disabled_guardrails_discard_unread_sources_without_rejecting_reply(self):
+        url = "https://example.com/prices"
+        source = {"title": "官方报价", "url": url, "snippet": "29 元每月"}
+        answer = {**ANSWER, "sources": [source, {**source, "url": "https://example.com/unread"},
+                                       {**source, "url": "mailto:sales@example.com"}]}
+        evidence = {"title": source["title"], "url": url, "text": source["snippet"], "truncated": False}
+        env = {"OPENAI_BASE_URL": "http://localhost:1234/v1", "SPIRIT_GUARDRAILS_ENABLED": "0"}
+        read_call = {"id": "read-1", "function": {"name": "read_webpage", "arguments": json.dumps({"url": url})}}
+        responses = [model_response(message={"tool_calls": [read_call]}),
+                     model_response(message={"content": "资料已齐备"}),
+                     model_response(message={"content": json.dumps(answer)})]
+        with patch.dict(os.environ, env, clear=True), \
+                patch("webapp.web_tools.read_webpage", return_value=evidence), \
+                patch("webapp.agent_runner.urllib.request.urlopen", side_effect=responses) as model:
+            result = run_department("市场部", "请核实报价")
+
+        self.assertEqual(3, model.call_count)
+        self.assertEqual(answer["response"], result["response"])
+        self.assertEqual([source], result["sources"])
+        self.assertEqual(2, result["guardrails"]["web_tools"]["discarded_sources"])
+
     def test_search_and_read_results_are_fed_back_before_structured_final_answer(self):
         answer = copy.deepcopy(ANSWER)
         answer["response"] = "@老板，根据读取的官方文档，LM Studio 支持工具调用。"
